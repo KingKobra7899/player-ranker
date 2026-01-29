@@ -1,6 +1,10 @@
 import streamlit as st
 import pandas as pd
 
+st.title("NHL Player Ranker (2024-2026 Even Strength)")
+st.subheader("Customize weights to rank NHL players based on your preferences.")
+st.caption("*Data Source: NHL, my xG model, and RAPM models.*")
+st.caption("*Created by @whydidigetatw (https://kiranroye.substack.com/ on substack)*")
 cols = [
     "goals",
     "a1",
